@@ -1,0 +1,19 @@
+cmd  --> command prompt
+
+code .  ---> code ---> vs code
+
+cd  ---> change dir
+.   ---> pwd (present working dir)
+..  ---> parent
+
+dir  ---> list all files in pwd
+
+python --version  ---> to check version python
+
+git --version  ---> to check version of git
+
+multiples of 5 (1 to 100)
+check wheather the given number is palindrome or not
+count the number of digits in a number
+check wheather a given number is a prime number or not
+sum of the digits in a given number
